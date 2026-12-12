@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kies een Vinger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #060612;
+  --glass: rgba(255,255,255,0.04);
+  --border: rgba(255,255,255,0.08);
+  --accent: #c026d3;
+  --accent2: #06b6d4;
+  --text: #f0f0ff;
+  --muted: rgba(255,255,255,0.45);
+}
+* { margin:0; padding:0; box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+body {
+  min-height: 100dvh;
+  background: radial-gradient(circle at 20% 10%, rgba(192,38,211,0.18), transparent 50%),
+              radial-gradient(circle at 80% 90%, rgba(6,182,212,0.15), transparent 50%),
+              var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  padding: 48px 20px;
+}
+main { max-width: 480px; margin: 0 auto; }
+h1 {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 56px; letter-spacing: 2px; text-align: center;
+  background: linear-gradient(90deg, var(--accent), var(--accent2));
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+p.sub { text-align: center; color: var(--muted); margin: 4px 0 32px; }
+ul { list-style: none; display: grid; gap: 12px; }
+a {
+  display: flex; align-items: center; gap: 14px;
+  padding: 18px 20px; border-radius: 16px;
+  background: var(--glass); border: 1px solid var(--border);
+  color: var(--text); text-decoration: none; font-weight: 500; font-size: 18px;
+  transition: border-color .2s, transform .1s;
+}
+a:hover, a:focus-visible { border-color: var(--accent); outline: none; }
+a:active { transform: scale(0.98); }
+.emoji { font-size: 26px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Kies een Vinger</h1>
+  <p class="sub">Kies een spel</p>
+  <ul>
+    <li><a href="/pick-a-finger/"><span class="emoji">👆</span>Pick a Finger</a></li>
+    <li><a href="/snelste-vinger/"><span class="emoji">⚡</span>Snelste Vinger</a></li>
+    <li><a href="/muntje/"><span class="emoji">🪙</span>Muntje Gooien</a></li>
+    <li><a href="/draden/"><span class="emoji">✂️</span>Draden Doorknippen</a></li>
+    <li><a href="/krokodil/"><span class="emoji">🐊</span>Krokodil</a></li>
+    <li><a href="/mijnenveld/"><span class="emoji">💣</span>Mijnenveld</a></li>
+    <li><a href="/meest-waarschijnlijk/"><span class="emoji">🤔</span>Meest Waarschijnlijk</a></li>
+  </ul>
+</main>
+</body>
+</html>
